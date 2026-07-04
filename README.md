@@ -2,6 +2,8 @@
 
 A production-ready, high-performance network client built to integrate GraphQL APIs natively into Unreal Engine. Execute queries and mutations completely non-blocking via C++ or optimized Async Blueprint nodes, manage text-based queries seamlessly, and parse complex relational responses with zero boilerplate.
 
+> Click to open [the HTML version of the GraphQL Client documentation](https://pandoa.github.io/GraphQLClient/?utm_source=github).
+
 ## Features
 
 * **Native GraphQL Operations:** Out-of-the-box support for queries, mutations, complex operation names, and dynamic JSON variables.
@@ -14,7 +16,7 @@ A production-ready, high-performance network client built to integrate GraphQL A
 
 ## Installation
 
-1. Get the **GraphQL Client** plugin from [Fab](https://www.fab.com/listings/<uid>).
+1. [Get the **GraphQL Client** plugin from Fab](https://www.fab.com/listings/2e4c42bb-5ae8-4301-bab9-24bfbf4d9d1a).
 
 2. Click **Install to Engine** from the Epic Games Launcher to add it to your Unreal Engine installation.
 
